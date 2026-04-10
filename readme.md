@@ -65,7 +65,6 @@ Active in sports — Cricket and Basketball, regular participant in team tournam
 ## 📫 Contact Me
 
 - **Email:** bharathprasanna.career@gmail.com
-- **Phone:** +91 7339458125
 - **LinkedIn:** [linkedin.com/in/bharathprasanna-t-982592329](https://linkedin.com/in/bharathprasanna-t-982592329)
 - **Location:** Chennai, India
 
